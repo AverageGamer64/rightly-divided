@@ -76,7 +76,9 @@ The Mac version is signed and notarized by Apple, and the Windows version is sig
 
 ## Support the project
 
-Rightly Divided is free, made by one person, and will stay free. If it is a blessing to you and you would like to give, thank you:
+Rightly Divided is free, made by one person, and will stay free. Keeping it going does cost money, though: there are monthly and yearly fees to keep the project live (such as Apple's yearly developer fee and the monthly cost of signing the Windows version, so your computer trusts it), and computers and devices to buy for building and testing it on Windows, Mac and Linux.
+
+If it is a blessing to you and you would like to give, thank you:
 
 <p>
   <a href="https://ko-fi.com/micaho98765"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support on Ko-fi" height="36"></a>
