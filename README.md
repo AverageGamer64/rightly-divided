@@ -70,7 +70,7 @@ Get the newest version from the **[Releases page](../../releases/latest)**. You 
 
 **Mac**
 - Open the Apple menu › **About This Mac**.
-- If it says **Chip: Apple M1** (or M2, M3 and so on): `RightlyDivided-1.0.0-mac-arm64.dmg`
+- If it says **Chip: Apple M1** (or M2, M3 and so on) or **Chip: Apple A18 Pro** (or another A chip): `RightlyDivided-1.0.0-mac-arm64.dmg`
 - If it says **Processor: … Intel**: `RightlyDivided-1.0.0-mac-x64.dmg`
 
 **Linux** (64-bit PC): `RightlyDivided-1.0.0-x86_64.AppImage`
