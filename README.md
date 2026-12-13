@@ -16,13 +16,9 @@
 
 <p align="center"><a href="../../releases/latest"><b>Download Rightly Divided 1.0</b></a> for Windows, Mac and Linux</p>
 
-<p align="center"><a href="#download">Download</a> &nbsp;·&nbsp; <a href="#what-it-can-do">What it can do</a> &nbsp;·&nbsp; <a href="#how-your-notes-are-stored">Notes</a> &nbsp;·&nbsp; <a href="#private-by-design">Privacy</a> &nbsp;·&nbsp; <a href="#support-the-project">Support</a> &nbsp;·&nbsp; <a href="#questions-problems-and-ideas">Questions</a></p>
-
 ## Watch the trailer
 
 [![Rightly Divided trailer on YouTube](https://img.youtube.com/vi/cAvwfAzQqTg/maxresdefault.jpg)](https://www.youtube.com/watch?v=cAvwfAzQqTg)
-
----
 
 ## About
 
@@ -31,8 +27,6 @@ Rightly Divided puts reading first. It is built to feel like an ambient music pl
 It is the **King James Bible only**, in the Pure Cambridge Edition. There are no other translations, no ads, and no accounts.
 
 A short setup the first time you open it lets you choose how it looks and works. You can run it again, or reset everything, from Settings › About.
-
----
 
 ## What it can do
 
@@ -46,13 +40,9 @@ A short setup the first time you open it lets you choose how it looks and works.
 - **Make it yours:** 13 built-in themes, several with live backgrounds, a theme editor, your choice of fonts, and themes you can share.
 - **For everyone:** full keyboard use, screen reader labels, a high-contrast setting, reduced motion, and larger menus and buttons.
 
----
-
 ## Coming from King James Pure Bible Search?
 
 Settings › Your things › **Import from King James Pure Bible Search** finds its notes file (`.kjn`) on your computer and brings in your notes, highlights, highlighter names and colors, and your own cross-references. You choose what comes in, and nothing comes in until you press **Bring in**. You can also do this during the first setup.
-
----
 
 ## How your notes are stored
 
@@ -65,13 +55,9 @@ Your notes are never locked inside the app. They are ordinary Markdown (`.md`) f
 - **Backups.** The app backs up your notes, highlights, bookmarks and settings about once a day, kept apart from your notes folder (Settings › Your things).
 - **Moving to another computer.** Settings › Your things › **Export all** saves everything in one file; **Import** on the other computer lets you choose what to bring in.
 
----
-
 ## Private by design
 
 Rightly Divided collects nothing and sends nothing. There is no tracking and no account. The only time it goes online is an optional check for new versions, once a day, which you can turn off. It never downloads or installs anything by itself.
-
----
 
 ## Download
 
@@ -88,8 +74,6 @@ Get the newest version from the **[Releases page](../../releases/latest)**. Choo
 
 The Mac version is signed and notarized by Apple, and the Windows version is signed. Install steps are on the Releases page.
 
----
-
 ## Support the project
 
 Rightly Divided is free, made by one person, and will stay free. Keeping it going does cost money, though: there are monthly and yearly fees to keep the project live (such as Apple's yearly developer fee and the monthly cost of signing the Windows version), and computers and devices to buy for building and testing it on Windows, Mac and Linux.
@@ -104,19 +88,13 @@ If it is a blessing to you and you would like to give, thank you:
 
 Despite the names, no coffee is involved: both are simple ways to give any amount you like, and it all goes toward the project.
 
----
-
 ## Questions, problems and ideas
 
 Please open an [issue](../../issues). Say what you tried, what happened, and which computer you use. Settings › About › **Report a problem** makes a plain-text summary you can attach; it holds no notes or Bible text, and nothing is sent unless you send it.
 
----
-
 ## Credits
 
 The Pure Cambridge Edition text is courtesy of [bibleprotector.com](https://www.bibleprotector.com). Rights in the Authorized Version in the United Kingdom are vested in the Crown. The full list of credits and licenses for every text, font and library is in the app, under Settings › About › Credits and licenses.
-
----
 
 ## License
 
