@@ -61,18 +61,21 @@ Rightly Divided collects nothing and sends nothing. There is no tracking and no 
 
 ## Download
 
-Get the newest version from the **[Releases page](../../releases/latest)**. Choose the file for your computer:
+Get the newest version from the **[Releases page](../../releases/latest)**. You need **only one** file. Find your computer:
 
-| Computer | File |
-|---|---|
-| **Windows** (most PCs) | `RightlyDivided-1.0.0-Setup.exe` |
-| Windows, no install | `RightlyDivided-1.0.0-Portable.exe`, or `-Portable-Guest.exe` (forgets everything when closed) |
-| **Windows on ARM** | `RightlyDivided-1.0.0-Setup-arm64.exe` |
-| **Mac with an Apple chip** (M1 and newer) | `RightlyDivided-1.0.0-mac-arm64.dmg` |
-| **Mac with an Intel chip** | `RightlyDivided-1.0.0-mac-x64.dmg` |
-| **Linux** (64-bit PC) | `RightlyDivided-1.0.0-x86_64.AppImage` |
+**Windows**
+- **Most PCs:** `RightlyDivided-1.0.0-Setup.exe`. Installs like any other program.
+- **Windows on ARM** (for example Snapdragon laptops): `RightlyDivided-1.0.0-Setup-arm64.exe`. Not sure? Open Settings › System › About and look at **System type**. Only choose this one if it says "ARM-based processor".
+- **Rather not install?** `RightlyDivided-1.0.0-Portable.exe` runs without installing and keeps its settings. `RightlyDivided-1.0.0-Portable-Guest.exe` forgets everything when closed.
 
-The Mac version is signed and notarized by Apple, and the Windows version is signed. Install steps are on the Releases page.
+**Mac**
+- Open the Apple menu › **About This Mac**.
+- If it says **Chip: Apple M1** (or M2, M3 and so on): `RightlyDivided-1.0.0-mac-arm64.dmg`
+- If it says **Processor: … Intel**: `RightlyDivided-1.0.0-mac-x64.dmg`
+
+**Linux** (64-bit PC): `RightlyDivided-1.0.0-x86_64.AppImage`
+
+The other files on the Releases page (checksums and source code) are not needed to install. The Mac version is signed and notarized by Apple, and the Windows version is signed. Install steps are on the Releases page.
 
 ## Support the project
 
