@@ -86,6 +86,8 @@ If it is a blessing to you and you would like to give, thank you:
   <a href="https://buymeacoffee.com/micaho98765"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="36"></a>
 </p>
 
+Despite the names, no coffee is involved: both are simple ways to give any amount you like, and it all goes toward the project.
+
 ## Questions, problems and ideas
 
 Please open an [issue](../../issues). Say what you tried, what happened, and which computer you use. Settings › About › **Report a problem** makes a plain-text summary you can attach; it holds no notes or Bible text, and nothing is sent unless you send it.
