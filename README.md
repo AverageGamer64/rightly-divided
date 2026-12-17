@@ -93,7 +93,7 @@ Despite the names, no coffee is involved: both are simple ways to give any amoun
 
 ## Questions, problems and ideas
 
-Please open an [issue](../../issues). Say what you tried, what happened, and which computer you use. Settings › About › **Report a problem** makes a plain-text summary you can attach; it holds no notes or Bible text, and nothing is sent unless you send it.
+Please open an [issue](../../issues). Say what you tried, what happened, and which computer you use. No GitHub account? Email [RightlyDivided.Dev@gmail.com](mailto:RightlyDivided.Dev@gmail.com). Settings › About › **Report a problem** makes a plain-text summary you can attach; it holds no notes or Bible text, and nothing is sent unless you send it.
 
 ## Credits
 
